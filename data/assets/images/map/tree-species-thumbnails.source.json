@@ -1,0 +1,109 @@
+{
+  "description": "樹種ポリゴンの配信タイルをmorivisの既存スタイルで描画したサムネイル。",
+  "renderer": "@ml2drender/wasm@0.3.1",
+  "width": 512,
+  "height": 512,
+  "opacity": 1,
+  "background": "transparent",
+  "labels": false,
+  "entries": [
+    {
+      "file": "shiga_tree_species.webp",
+      "name": "滋賀県 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/rinya-shiga-maptiles",
+      "attribution": "滋賀県_林野庁加工",
+      "tileUrl": "https://rinya-geospatial.com/tiles/treespecies_25/14/14397/6479.pbf",
+      "sourceLayer": "treespecies_25_2023",
+      "xyzImageTile": {
+        "x": 14397,
+        "y": 6479,
+        "z": 14
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/shiga_tree_species.ts"
+    },
+    {
+      "file": "osaka_tree_species.webp",
+      "name": "大阪府 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/rinya-osaka",
+      "attribution": "大阪府_林野庁加工",
+      "tileUrl": "https://rinya-geospatial.com/tiles/treespecies_27/14/14365/6520.pbf",
+      "sourceLayer": "樹種ポリゴン_大阪府",
+      "xyzImageTile": {
+        "x": 14365,
+        "y": 6520,
+        "z": 14
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/osaka_tree_species.ts"
+    },
+    {
+      "file": "noto_2024_tree_species.webp",
+      "name": "能登地域（2024年） 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/rinya-treespecies-noto2024",
+      "attribution": "林野庁",
+      "tileUrl": "https://rinya-geospatial.com/tiles/treespecies_17/14/14422/6365.pbf",
+      "sourceLayer": "樹種ポリゴン",
+      "xyzImageTile": {
+        "x": 14422,
+        "y": 6365,
+        "z": 14
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/noto_2024_tree_species.ts"
+    },
+    {
+      "file": "nagasaki_tree_species.webp",
+      "name": "長崎県 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/rinya-nagasaki-maptiles",
+      "attribution": "長崎県_林野庁加工",
+      "tileUrl": "https://rinya-geospatial.com/tiles/treespecies_42/15/28182/13162.pbf",
+      "sourceLayer": "樹種ポリゴン_長崎県",
+      "xyzImageTile": {
+        "x": 28182,
+        "y": 13162,
+        "z": 15
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/nagasaki_tree_species.ts"
+    },
+    {
+      "file": "ehime_tree_species.webp",
+      "name": "愛媛県 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/rinya-ehime-maptiles",
+      "attribution": "愛媛県林業政策課_林野庁加工",
+      "tileUrl": "https://rinya-geospatial.com/tiles/treespecies_38/13/7130/3275.pbf",
+      "sourceLayer": "樹種ポリゴン_愛媛県",
+      "xyzImageTile": {
+        "x": 7130,
+        "y": 3275,
+        "z": 13
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/ehime_tree_species.ts"
+    },
+    {
+      "file": "tottori_tree_species.webp",
+      "name": "鳥取県 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/tree_species_tottori",
+      "attribution": "鳥取県林政企画課",
+      "tileUrl": "https://rinya-tottori.geospatial.jp/tile/rinya/2024/tree_species_tottori/14/14282/6470.pbf",
+      "sourceLayer": "樹種ポリゴン_鳥取県",
+      "xyzImageTile": {
+        "x": 14282,
+        "y": 6470,
+        "z": 14
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/tottori_tree_species.ts"
+    },
+    {
+      "file": "toyama_tree_species.webp",
+      "name": "富山県 樹種ポリゴン",
+      "sourcePage": "https://www.geospatial.jp/ckan/dataset/tree_species",
+      "attribution": "富山県森林政策課",
+      "tileUrl": "https://rinya-toyama.geospatial.jp/tile/rinya/2024/tree_species/14/14438/6402.pbf",
+      "sourceLayer": "tree_species_toyamaken",
+      "xyzImageTile": {
+        "x": 14438,
+        "y": 6402,
+        "z": 14
+      },
+      "styleFile": "frontend/src/routes/map/data/entries/vector/mvt/polygon/toyama_tree_species.ts"
+    }
+  ]
+}
